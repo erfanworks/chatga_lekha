@@ -1,0 +1,1 @@
+[{"dev":{"CER_codepoint":1.0,"CER_grapheme":1.0,"WER":1.0,"clips":34,"dialect_recall":0.0,"dialect_ref_words":221},"epoch":1,"minutes":17.8,"train_loss":7.3727},{"dev":{"CER_codepoint":1.0,"CER_grapheme":1.0,"WER":1.0,"clips":34,"dialect_recall":0.0,"dialect_ref_words":221},"epoch":2,"minutes":35.9,"train_loss":3.315}]

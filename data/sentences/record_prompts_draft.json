@@ -1,0 +1,249 @@
+{
+ "version": "prompts-draft-1",
+ "status": "draft_pending_md_approval",
+ "source": "ChatgaiyyaAlap (CC BY 4.0, DOI 10.17632/wtms9xbkkw.1), Chittagonian column",
+ "rules": "NFC; 4-9 words; approved canonical_map applied (তোই/বালা sentences excluded); no exact or 3-word overlap with locked-1 test set or Ben-10 dev/test r42 (raw and canonical forms on both sides)",
+ "eligible_count": 3596,
+ "prompts": [
+  {
+   "id": "p01",
+   "text": "আঁর বহুত শরীর হারাপ।",
+   "standard_bn": "আমার খুব শরীর খারাপ",
+   "source_text": "অ্যাঁর বহুত শরীর হারাপ",
+   "source_row": 486,
+   "canonicalized": true
+  },
+  {
+   "id": "p02",
+   "text": "ক্যান গরে কেডা অনে।",
+   "standard_bn": "কেমন করে কে আপনি",
+   "source_text": "ক্যান গরে কেডা অনে",
+   "source_row": 610,
+   "canonicalized": false
+  },
+  {
+   "id": "p03",
+   "text": "অ্যাঁরারে অ্যাঁরার মা যেল্লে গরে ফরাইতু।",
+   "standard_bn": "আমাদেরকে আমাদের মা যেমন করে পড়াতো",
+   "source_text": "অ্যাঁরারে অ্যাঁরার মা যেল্লে গরে ফরাইতু",
+   "source_row": 692,
+   "canonicalized": false
+  },
+  {
+   "id": "p04",
+   "text": "আঁরা চিটাংঅর ভাষাত মজা গরি।",
+   "standard_bn": "আমরা চট্টগ্রামের ভাষায় মজা করি",
+   "source_text": "অ্যাঁরা চিটাংঅর ভাষাত মজা গরি",
+   "source_row": 828,
+   "canonicalized": true
+  },
+  {
+   "id": "p05",
+   "text": "আঁর হাছে তোঁয়ার নাটক গম লাইগ্যে।",
+   "standard_bn": "আমার কাছে তোমার নাটক ভাল লেগেছে",
+   "source_text": "অ্যাঁর হাছে তোঁয়ার নাটক গম লাইগ্যে",
+   "source_row": 993,
+   "canonicalized": true
+  },
+  {
+   "id": "p06",
+   "text": "ন বদ্দা ন পাইজ্জুম।",
+   "standard_bn": "না ভাই পারবো না",
+   "source_text": "ন বদ্দা ন পাইজ্জুম",
+   "source_row": 1062,
+   "canonicalized": false
+  },
+  {
+   "id": "p07",
+   "text": "কর্ণফুলীর সাম্পান ওয়ালা আঁর মন হারি লইলে।",
+   "standard_bn": "কর্ণফুলীর সাম্পান ওয়ালা আমার মন কেড়ে নিলে",
+   "source_text": "কর্ণফুলীর সাম্পান ওয়ালা অ্যাঁর মন হারি লইলে",
+   "source_row": 1256,
+   "canonicalized": true
+  },
+  {
+   "id": "p08",
+   "text": "হানায় হানায় পূরণ ন অইলে সাম্পান ন ছারস।",
+   "standard_bn": "কানায় কানায় পুরন না হলে সাম্পান ছাড়িস না",
+   "source_text": "হানায় হানায় পূরণ ন অইলে সাম্পান ন ছারস",
+   "source_row": 1324,
+   "canonicalized": false
+  },
+  {
+   "id": "p09",
+   "text": "তুঁই ইবে আঁর কাম গর।",
+   "standard_bn": "তুই এটি আমার কাজ কর",
+   "source_text": "তুঁই ইবে অ্যাঁর কাম গর",
+   "source_row": 1498,
+   "canonicalized": true
+  },
+  {
+   "id": "p10",
+   "text": "আঁই খোয়াব চ্যাঁইতে ডর পাইয়্যুম।",
+   "standard_bn": "আমি স্বপ্ন দেখতে ভয় পাবো",
+   "source_text": "অ্যাঁই খোয়াব চ্যাঁইতে ডর পাইয়্যুম",
+   "source_row": 1500,
+   "canonicalized": true
+  },
+  {
+   "id": "p11",
+   "text": "পইত্তে উডন ফাইত্ত তো।",
+   "standard_bn": "ভোরে উঠতে পারবে তো",
+   "source_text": "পইত্তে উডন ফাইত্ত তো",
+   "source_row": 1628,
+   "canonicalized": false
+  },
+  {
+   "id": "p12",
+   "text": "আঁরা কি আচা আচা ব্যাংকওত যাইয়্যুম।",
+   "standard_bn": "আমরা কি সত্য সত্য ব্যাংকে যাবো",
+   "source_text": "অ্যাঁরা কি আচা আচা ব্যাংকওত যাইয়্যুম",
+   "source_row": 1971,
+   "canonicalized": true
+  },
+  {
+   "id": "p13",
+   "text": "ফাডা কেথা তুন খোয়াব ন চ্যাঁইস।",
+   "standard_bn": "ছেড়া কাথা থেকে স্বপ্ন দেখিস না",
+   "source_text": "ফাডা কেথা তুন খোয়াব ন চ্যাঁইস",
+   "source_row": 2064,
+   "canonicalized": false
+  },
+  {
+   "id": "p14",
+   "text": "মাতা গরম অই যায়।",
+   "standard_bn": "মাথা গরম হয়ে যায়",
+   "source_text": "মাতা গরম অই যায়",
+   "source_row": 2086,
+   "canonicalized": false
+  },
+  {
+   "id": "p15",
+   "text": "অনে দয়া গরে অ্যাঁরার ফেলায় ন যাইবেন।",
+   "standard_bn": "আপনি দয়া করে আমাদের ফেলে যাবেন না",
+   "source_text": "অনে দয়া গরে অ্যাঁরার ফেলায় ন যাইবেন",
+   "source_row": 2309,
+   "canonicalized": false
+  },
+  {
+   "id": "p16",
+   "text": "য্যাই নিজর কাম গর য্যাই।",
+   "standard_bn": "যেয়ে নিজের কাজ কর যেয়ে",
+   "source_text": "য্যাই নিজর কাম গর য্যাই",
+   "source_row": 2426,
+   "canonicalized": false
+  },
+  {
+   "id": "p17",
+   "text": "চুখ লইয়্যে বিপদ তুন বাঁচিত চেষ্টা গরে।",
+   "standard_bn": "চোখ নিয়ে বিপদ থেকে বাঁচতে চেষ্টা করে",
+   "source_text": "চুখ লইয়্যে বিপদ তুন বাঁচিত চেষ্টা গরে",
+   "source_row": 2523,
+   "canonicalized": false
+  },
+  {
+   "id": "p18",
+   "text": "উজ্ঞো গাড়ির লাই হইজ্যে।",
+   "standard_bn": "একটা গাড়ির জন্য ঝগড়া",
+   "source_text": "উজ্ঞো গাড়ির লাই হইজ্যে",
+   "source_row": 2562,
+   "canonicalized": false
+  },
+  {
+   "id": "p19",
+   "text": "এক্কানা হাছে লইয়্যে হইলো।",
+   "standard_bn": "একটু কাছে নিয়ে বলল",
+   "source_text": "এক্কানা হাছে লইয়্যে হইলো",
+   "source_row": 2979,
+   "canonicalized": false
+  },
+  {
+   "id": "p20",
+   "text": "আঁরে তোঁয়াইন পাইয়্যুম নি।",
+   "standard_bn": "আমাকে খুঁজে পাবো নাকি",
+   "source_text": "অ্যাঁরে তোঁয়াইন পাইয়্যুম নি",
+   "source_row": 3118,
+   "canonicalized": true
+  },
+  {
+   "id": "p21",
+   "text": "হথার উদ্দি উধে হথা কিল্লাই।",
+   "standard_bn": "কথার উপরে শুধু কথা কেন",
+   "source_text": "হথার উদ্দি উধে হথা কিল্লাই",
+   "source_row": 3136,
+   "canonicalized": false
+  },
+  {
+   "id": "p22",
+   "text": "ইতে গরু লইয়্যে যায়।",
+   "standard_bn": "সে গরু নিয়ে যায়",
+   "source_text": "ইতে গরু লইয়্যে যায়",
+   "source_row": 3358,
+   "canonicalized": false
+  },
+  {
+   "id": "p23",
+   "text": "ওডে তুন হইলো কাঠ আঁরে ন।",
+   "standard_bn": "সেখানে থেকে বলল কাঠ আমাকে না",
+   "source_text": "ওডে তুন হইলো কাঠ অ্যাঁরে ন",
+   "source_row": 3391,
+   "canonicalized": true
+  },
+  {
+   "id": "p24",
+   "text": "কিন্তু ছোড বইন গফ গরের।",
+   "standard_bn": "কিন্তু ছোট বোন গল্প করছে",
+   "source_text": "কিন্তু ছোড বইন গফ গরের",
+   "source_row": 3459,
+   "canonicalized": false
+  },
+  {
+   "id": "p25",
+   "text": "রাজা অক্কলরে লইয়্যে শিকার গরিতে গিল।",
+   "standard_bn": "রাজা সবাইকে নিয়ে শিকার করতে গেল",
+   "source_text": "রাজা অক্কলরে লইয়্যে শিকার গরিতে গিল",
+   "source_row": 3465,
+   "canonicalized": false
+  },
+  {
+   "id": "p26",
+   "text": "তঁইলে দেশর বহুত উপকার অইব্যু।",
+   "standard_bn": "তাহলে দেশের অনেক উপকার হবে",
+   "source_text": "তঁইলে দেশর বহুত উপকার অইব্যু",
+   "source_row": 3493,
+   "canonicalized": false
+  },
+  {
+   "id": "p27",
+   "text": "দেশর লাই দুইয়্যান গরে দে।",
+   "standard_bn": "দেশের জন্য দুইটা করে ডিম দেয়",
+   "source_text": "দেশর লাই দুইয়্যান গরে দে",
+   "source_row": 3495,
+   "canonicalized": false
+  },
+  {
+   "id": "p28",
+   "text": "আঁর গাড়ি লইয়্যে ইতে।",
+   "standard_bn": "আমার গাড়ি নিয়ে সে",
+   "source_text": "অ্যাঁর গাড়ি লইয়্যে ইতে",
+   "source_row": 3772,
+   "canonicalized": true
+  },
+  {
+   "id": "p29",
+   "text": "তোঁয়ার হাছে আঁরে ন ফাইবে।",
+   "standard_bn": "তোমার কাছে আমাকে পাবে না",
+   "source_text": "তোঁয়ার হাছে অ্যাঁরে ন ফাইবে",
+   "source_row": 3852,
+   "canonicalized": true
+  },
+  {
+   "id": "p30",
+   "text": "মেঘবতী ইতার মেঘর উদ্দি ঘর।",
+   "standard_bn": "মেঘবতী তার মেঘের উপরে ঘর",
+   "source_text": "মেঘবতী ইতার মেঘর উদ্দি ঘর",
+   "source_row": 3900,
+   "canonicalized": false
+  }
+ ]
+}

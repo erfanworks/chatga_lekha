@@ -1,0 +1,80 @@
+{
+ "status": "PROPOSED v28 pending Md approval (adds অ্যাঁরার→আঁরার, অ্যাঁরারে→আঁরারে; evidence Ben-10 train আঁরার 203/আঁরারে 38 vs অ্যাঁ- 0). Do not apply until Md confirms.",
+ "decision_basis": "Md delegated the decision after describing his usage (তোই = close friends/younger; তুই 'tooui' = respectful peer/unfamiliar). Muse analysed ChatgaiyyaAlap parallels, Ben-10 speech, and phrasebook sources (Wikitravel/Wikivoyage Chittagonian phrasebooks).",
+ "levels": {
+  "আপনি_level": {
+   "pronoun": "অনে",
+   "possessive": "অনর",
+   "verb_example": "আছন"
+  },
+  "তুমি_level": {
+   "pronoun": "তুই",
+   "possessive": "তোঁয়ার",
+   "plural": "তোঁয়ারা",
+   "verb_example": "আছো"
+  },
+  "তুই_level_intimate": {
+   "pronoun": "তুঁই",
+   "possessive": "তুঁর",
+   "plural": "তুঁরা",
+   "verb_example": "আছস"
+  }
+ },
+ "canonical_map": {
+  "তোয়ার": "তোঁয়ার",
+  "অ্যাঁই": "আঁই",
+  "অ্যাঁর": "আঁর",
+  "অ্যাঁরা": "আঁরা",
+  "অ্যাঁরে": "আঁরে",
+  "হডে": "খডে",
+  "টান্ডা": "ঠান্ডা",
+  "কডে": "খডে",
+  "আজিয়া": "আজিয়ে",
+  "ধইন্যবাদ": "ধন্যবাদ",
+  "কইলজ্যা": "খইলজা",
+  "অ্যাঁরার": "আঁরার",
+  "অ্যাঁরারে": "আঁরারে"
+ },
+ "no_cross_level_mapping": "তুই and তুঁই are different respect levels, never map one to the other.",
+ "variants_kept_in_lexicon": [
+  "তোই",
+  "তোয়ার",
+  "অ্যাঁই",
+  "অ্যাঁর",
+  "অ্যাঁরা",
+  "অ্যাঁরে",
+  "হডে",
+  "কডে",
+  "টান্ডা",
+  "বালা",
+  "আজিয়া",
+  "ধইন্যবাদ",
+  "কইলজ্যা",
+  "অ্যাঁরার",
+  "অ্যাঁরারে"
+ ],
+ "evidence": "Alap parallels: তুঁই->std তুই 177/196, তুই->std তুমি 34/35, তোঁয়ার->তোমার 154, তুঁর->তোর 151, std আপনি->অনে 40. Ben-10 speech: তুই 307, তুঁই 94, অনে 35. Phrasebooks: তুঁই কেন আছো (friend), অনে কেন আছন (formal). Md usage: তোই intimate, তুই respectful peer.",
+ "apply_at": "output/lexicon layer only; never to ASR training transcripts",
+ "context_dependent_map": {
+  "তোই": "তুঁই",
+  "rule": "Apply ONLY when তোই is used as pronoun: lexicon/suggestion layer always; ASR output only when তোই is clause-initial or immediately precedes a verb/noun phrase as subject. NEVER blind-replace: Ben-10 has 5 non-pronoun uses (e.g. 'তোই আঁর ওতো', 'আবার তোই, এ?') that must stay তোই.",
+  "roman": {
+   "তুঁই": [
+    "toi",
+    "tui"
+   ],
+   "তুই": [
+    "tui"
+   ],
+   "suggestion_rule": "'toi' -> তুঁই; 'tui' -> both levels (তুই first, তুঁই second)"
+  },
+  "বালা": {
+   "to": "ভালা",
+   "when": "only when বালা means ভালো (good)",
+   "exception": "do NOT map when the next token starts with মুসিবত (বালা-মুসিবত = calamity; Ben-10 train clips 878/882: \"বউত বালা-মুসিবতর তুন\")",
+   "implementation": "check next token (hyphen or space separated) before mapping; keyboard suggestion layer keeps বালা as a candidate"
+  }
+ },
+ "verified_status": "Md approved on 2026-12-19: three-level structure, হাইয়্যুনে as his intimate verb form, spoken-form priority, কিল্লাই, all spelling-rule rows, থাইক্কো in S20, and the ~1GB audio download.",
+ "spelling_principle": "spoken-form priority: canonical output uses spoken forms (খডে, আঁই, ভালা, ঠান্ডা); written forms (হডে, অ্যাঁই, টান্ডা) stay as lexicon variants"
+}

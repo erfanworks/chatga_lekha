@@ -1,0 +1,150 @@
+{
+  "version": "locked-1",
+  "locked": "2026-12-19",
+  "approved_by": "Md (এই কথোপকথনে সরাসরি অনুমোদন, 2026-12-19)",
+  "note": "এই সেট কখনো LM/মডেল ট্রেনিংয়ে যাবে না। সব টেক্সট NFC।",
+  "sentences": [
+    {
+      "id": "s01",
+      "spoken": "তুঁই ভাত হাইয়্যুনে?",
+      "expected": "তুঁই ভাত হাইয়্যুনে?",
+      "standard_bn": "তুই ভাত খেয়েছিস?",
+      "status": "locked_md_approved",
+      "md_spoken_form": "তোই ভাত হাইয়্যুনে?",
+      "note": "Md মুখে তোই বলেন; প্রত্যাশিত আউটপুট canonical তুঁই (variant_map context rule)"
+    },
+    {
+      "id": "s02",
+      "spoken": "আঁই গম আছি",
+      "expected": "আঁই গম আছি",
+      "standard_bn": "আমি ভালো আছি",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s03",
+      "spoken": "তুই ক্যান আছো?",
+      "expected": "তুই ক্যান আছো?",
+      "standard_bn": "তুমি কেমন আছো?",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s04",
+      "spoken": "আঁরা চাটগাঁইয়া",
+      "expected": "আঁরা চাটগাঁইয়া",
+      "standard_bn": "আমরা চাটগাঁইয়া",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s05",
+      "spoken": "আঁর বুলি আঁর গর্ব",
+      "expected": "আঁর বুলি আঁর গর্ব",
+      "standard_bn": "আমার ভাষা আমার গর্ব",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s06",
+      "spoken": "ওবা, হুনো",
+      "expected": "ওবা, হুনো",
+      "standard_bn": "এই, শোনো",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s07",
+      "spoken": "তুই খডে যাইবা?",
+      "expected": "তুই খডে যাইবা?",
+      "standard_bn": "তুমি কোথায় যাবে?",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s08",
+      "spoken": "আঁই ঘরত যাইয়্যুম",
+      "expected": "আঁই ঘরত যাইয়্যুম",
+      "standard_bn": "আমি বাড়ি যাব",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s09",
+      "spoken": "হন সময় আইবা?",
+      "expected": "হন সময় আইবা?",
+      "standard_bn": "কখন আসবে?",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s10",
+      "spoken": "কিল্লাই দেরি গইল্লা?",
+      "expected": "কিল্লাই দেরি গইল্লা?",
+      "standard_bn": "কেন দেরি করলে?",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s11",
+      "spoken": "দইজ্জার পাড়ত বসি",
+      "expected": "দইজ্জার পাড়ত বসি",
+      "standard_bn": "সাগরপাড়ে বসি",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s12",
+      "spoken": "সাম্পান দেইক্কুনে?",
+      "expected": "সাম্পান দেইক্কুনে?",
+      "standard_bn": "সাম্পান দেখেছো কি?",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s13",
+      "spoken": "ফন্না শিখো মন দি",
+      "expected": "ফন্না শিখো মন দি",
+      "standard_bn": "মন দিয়ে পড়ালেখা শেখো",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s14",
+      "spoken": "খইলজা ঠান্ডা গরো",
+      "expected": "খইলজা ঠান্ডা গরো",
+      "standard_bn": "মন ঠান্ডা করো",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s15",
+      "spoken": "আজিয়ে বাজারত যাইয়্যুম",
+      "expected": "আজিয়ে বাজারত যাইয়্যুম",
+      "standard_bn": "আজ বাজারে যাব",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s16",
+      "spoken": "চা হাইবা নে?",
+      "expected": "চা হাইবা নে?",
+      "standard_bn": "চা খাবে কি?",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s17",
+      "spoken": "আঁরে এক্কানা সাহায্য গরো",
+      "expected": "আঁরে এক্কানা সাহায্য গরো",
+      "standard_bn": "আমাকে একটু সাহায্য করো",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s18",
+      "spoken": "তোঁয়ার নাম কিতা?",
+      "expected": "তোঁয়ার নাম কিতা?",
+      "standard_bn": "তোমার নাম কী?",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s19",
+      "spoken": "কালিয়া আবার আইয়্যুম",
+      "expected": "কালিয়া আবার আইয়্যুম",
+      "standard_bn": "কাল আবার আসব",
+      "status": "locked_md_approved"
+    },
+    {
+      "id": "s20",
+      "spoken": "ধন্যবাদ, ভালা থাইক্কো",
+      "expected": "ধন্যবাদ, ভালা থাইক্কো",
+      "standard_bn": "ধন্যবাদ, ভালো থেকো",
+      "status": "locked_md_approved"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+[
+  {
+    "id": "ctg_0001",
+    "chatgaiya": "তুই",
+    "variants": [],
+    "roman": [
+      "tui"
+    ],
+    "standard_bn": "তুমি",
+    "english": "you (peer/respectful)",
+    "pos": "pronoun",
+    "frequency": 100,
+    "example": "তুই ক্যান আছো?",
+    "source": "md_approved_2026-12-19",
+    "verified": true,
+    "ipa": "",
+    "region": "chattogram"
+  },
+  {
+    "id": "ctg_0002",
+    "chatgaiya": "ভাত",
+    "variants": [],
+    "roman": [
+      "bhat",
+      "bat"
+    ],
+    "standard_bn": "ভাত",
+    "english": "rice/meal",
+    "pos": "noun",
+    "frequency": 95,
+    "example": "তুঁই ভাত হাইয়্যুনে?",
+    "source": "md_example",
+    "verified": true,
+    "ipa": "",
+    "region": "chattogram",
+    "notes": "roman 'bat' যোগ: Md অনুমোদন 2026-12-21 (মুখে ভ→ব)"
+  },
+  {
+    "id": "ctg_0003",
+    "chatgaiya": "হাইয়্যুনে",
+    "variants": [
+      "হাইয়ুনে"
+    ],
+    "roman": [
+      "haiyyune"
+    ],
+    "standard_bn": "খেয়েছিস কি",
+    "english": "have you eaten?",
+    "pos": "verb",
+    "frequency": 90,
+    "example": "তুঁই ভাত হাইয়্যুনে?",
+    "source": "md_example",
+    "verified": true,
+    "ipa": "",
+    "region": "chattogram"
+  },
+  {
+    "id": "ctg_0004",
+    "chatgaiya": "আঁই",
+    "variants": [],
+    "roman": [
+      "ai"
+    ],
+    "standard_bn": "আমি",
+    "english": "I",
+    "pos": "pronoun",
+    "frequency": 100,
+    "example": "আঁই গম আছি",
+    "source": "draft",
+    "verified": false,
+    "ipa": "",
+    "region": "chattogram"
+  },
+  {
+    "id": "ctg_0005",
+    "chatgaiya": "আঁরা",
+    "variants": [],
+    "roman": [
+      "ara"
+    ],
+    "standard_bn": "আমরা",
+    "english": "we",
+    "pos": "pronoun",
+    "frequency": 95,
+    "example": "আঁরা চাটগাঁইয়া",
+    "source": "draft",
+    "verified": false,
+    "ipa": "",
+    "region": "chattogram"
+  },
+  {
+    "id": "ctg_0006",
+    "chatgaiya": "আঁর",
+    "variants": [],
+    "roman": [
+      "ar"
+    ],
+    "standard_bn": "আমার",
+    "english": "my",
+    "pos": "pronoun",
+    "frequency": 95,
+    "example": "আঁর বুলি",
+    "source": "draft",
+    "verified": false,
+    "ipa": "",
+    "region": "chattogram"
+  },
+  {
+    "id": "ctg_0007",
+    "chatgaiya": "বুলি",
+    "variants": [],
+    "roman": [
+      "buli"
+    ],
+    "standard_bn": "ভাষা/কথা",
+    "english": "language/speech",
+    "pos": "noun",
+    "frequency": 85,
+    "example": "আঁর বুলি",
+    "source": "draft",
+    "verified": false,
+    "ipa": "",
+    "region": "chattogram"
+  },
+  {
+    "id": "ctg_0008",
+    "chatgaiya": "গম",
+    "variants": [],
+    "roman": [
+      "gom"
+    ],
+    "standard_bn": "ভালো",
+    "english": "good/well",
+    "pos": "adjective",
+    "frequency": 90,
+    "example": "আঁই গম আছি",
+    "source": "draft",
+    "verified": false,
+    "ipa": "",
+    "region": "chattogram"
+  },
+  {
+    "id": "ctg_0009",
+    "chatgaiya": "দইজ্জা",
+    "variants": [],
+    "roman": [
+      "doijja"
+    ],
+    "standard_bn": "সাগর",
+    "english": "sea",
+    "pos": "noun",
+    "frequency": 80,
+    "example": "দইজ্জার পাড়ত বসি",
+    "source": "draft",
+    "verified": false,
+    "ipa": "",
+    "region": "chattogram"
+  },
+  {
+    "id": "ctg_0010",
+    "chatgaiya": "ফন্না",
+    "variants": [],
+    "roman": [
+      "fonna"
+    ],
+    "standard_bn": "পড়ালেখা",
+    "english": "study/learning",
+    "pos": "noun",
+    "frequency": 70,
+    "example": "ফন্না শিখো",
+    "source": "draft",
+    "verified": false,
+    "ipa": "",
+    "region": "chattogram"
+  },
+  {
+    "id": "ctg_0011",
+    "chatgaiya": "সাম্পান",
+    "variants": [],
+    "roman": [
+      "sampan"
+    ],
+    "standard_bn": "সাম্পান (নৌকা)",
+    "english": "sampan boat",
+    "pos": "noun",
+    "frequency": 65,
+    "example": "সাম্পান দেইক্কুনে?",
+    "source": "draft",
+    "verified": false,
+    "ipa": "",
+    "region": "chattogram"
+  },
+  {
+    "id": "ctg_0012",
+    "chatgaiya": "খইলজা",
+    "variants": [
+      "কইলজ্যা"
+    ],
+    "roman": [
+      "khoilja",
+      "koilja"
+    ],
+    "standard_bn": "হৃদয়/মন",
+    "english": "heart",
+    "pos": "noun",
+    "frequency": 75,
+    "example": "খইলজা ঠান্ডা গরো",
+    "source": "draft",
+    "verified": false,
+    "ipa": "",
+    "region": "chattogram"
+  },
+  {
+    "id": "ctg_0013",
+    "chatgaiya": "ওবা",
+    "variants": [],
+    "roman": [
+      "oba"
+    ],
+    "standard_bn": "এই (ডাক)",
+    "english": "hey (call)",
+    "pos": "interjection",
+    "frequency": 80,
+    "example": "ওবা, হুনো",
+    "source": "draft",
+    "verified": false,
+    "ipa": "",
+    "region": "chattogram"
+  },
+  {
+    "id": "ctg_0014",
+    "chatgaiya": "তুঁই",
+    "variants": [
+      "তোই"
+    ],
+    "roman": [
+      "toi",
+      "tui"
+    ],
+    "standard_bn": "তুই",
+    "english": "you (intimate/younger)",
+    "pos": "pronoun",
+    "frequency": 90,
+    "example": "তুঁই ভাত হাইয়্যুনে?",
+    "source": "md_approved_2026-12-19",
+    "verified": true,
+    "ipa": "",
+    "region": "chattogram"
+  },
+  {
+    "id": "ctg_0015",
+    "chatgaiya": "অনে",
+    "variants": [],
+    "roman": [
+      "one"
+    ],
+    "standard_bn": "আপনি",
+    "english": "you (formal)",
+    "pos": "pronoun",
+    "frequency": 80,
+    "example": "অনে ক্যান আছন?",
+    "source": "md_approved_2026-12-19",
+    "verified": true,
+    "ipa": "",
+    "region": "chattogram"
+  }
+]

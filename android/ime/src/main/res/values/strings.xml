@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Placeholder name: the final app name is Md's decision (not locked). -->
+    <string name="ime_name">চাটগাঁইয়া কিবোর্ড (chatga_lekha)</string>
+    <string name="subtype_label">চাটগাঁইয়া</string>
+</resources>

@@ -86,3 +86,4 @@ Muse-এর নোট (AGENT_NOTE_V25)-এর বাড়তি দুটো �
 - **bn-BD মাপ (পথ ক):** শুধু Md-এর নিজের টেস্ট অডিও Google সার্ভারে পাঠানো যাবে, শুধু মাপের **আলাদা APK**-তে। পণ্যে (কিবোর্ড/সঙ্গী অ্যাপ) কোনো ক্লাউড নয় — সেখানে release-এ INTERNET অনুমতিই থাকবে না। (AGENT_PLAN §6 প্রশ্ন ৩-এর আংশিক উত্তর: পণ্যে ক্লাউড ASR নয়।)
 - Emulator নামানো হবে না; ডিভাইস টেস্ট Md-এর আসল ফোনে, Md বললে।
 - Fine-tune 2: indicwav2vec gated বলে বিকল্প `arijitx/wav2vec2-xls-r-300m-bengali` (Muse-এর খবর; Kaggle smoke PASS loss 11.795 → 3.743 — অযাচাইকৃত)। লাইসেন্স Hugging Face API-তে Apache-2.0, gated নয় (এজেন্ট যাচাই 2026-12-24)। lr সিদ্ধান্ত Md-এর কাছে বাকি।
+- **Fine-tune 2 lr = 1e-4** (Md অনুমোদিত 2026-12-24): xlsr-53-র মতোই, যাতে দুই মডেলের তুলনা fair হয়। Kaggle-এ training শুরু (Muse-এর খবর)।

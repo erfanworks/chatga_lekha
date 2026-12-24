@@ -43,7 +43,13 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
-data/external/
+# Third-party data (Ben-10, ChatgaiyyaAlap) stays out of git. One exception, approved by Md
+# 2026-12-24: our own approved spelling map. Git can't re-include a file whose parent folder is
+# excluded, so exclude the contents level by level instead of the folder.
+data/external/*
+!data/external/ben10_chittagong/
+data/external/ben10_chittagong/*
+!data/external/ben10_chittagong/variant_map.json
 data/audio/
 
 # Python / ML (fine-tune)

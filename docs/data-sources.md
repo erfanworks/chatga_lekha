@@ -23,6 +23,7 @@
 
 | মডেল | লাইসেন্স | sherpa-onnx-এ চলে? | অবস্থা |
 |---|---|---|---|
+| arijitx/wav2vec2-xls-r-300m-bengali (CTC, fine-tune 2-এর ভিত্তি) | Apache-2.0 (HF API, gated নয়) | সরাসরি model type নেই — ONNX export + অভিযোজন লাগবে | লাইসেন্স যাচাইকৃত 2026-12-24; indicwav2vec gated বলে বিকল্প |
 | tanmoyio/wav2vec2-large-xlsr-bengali (CTC) | CC BY-SA 4.0 (share-alike) | সরাসরি model type নেই — ONNX export + অভিযোজন লাগবে | মডেল কার্ড থেকে লাইসেন্স; মান দুর্বল (WER 88.58% OpenSLR-এ) |
 | Umong/indicwav2vec_v1_bengali_with_lm | লাইসেন্স লেখা দেখা যায়নি | একই | অযাচাইকৃত |
 | Omnilingual ASR CTC (Meta) | অযাচাইকৃত | **হ্যাঁ** — sherpa-onnx-এ `omnilingual` model config আছে | সোর্স কোডে যাচাইকৃত; বাংলায় মান Phase 0-তে মাপতে হবে |

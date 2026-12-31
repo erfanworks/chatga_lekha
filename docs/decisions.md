@@ -87,3 +87,9 @@ Muse-এর নোট (AGENT_NOTE_V25)-এর বাড়তি দুটো �
 - Emulator নামানো হবে না; ডিভাইস টেস্ট Md-এর আসল ফোনে, Md বললে।
 - Fine-tune 2: indicwav2vec gated বলে বিকল্প `arijitx/wav2vec2-xls-r-300m-bengali` (Muse-এর খবর; Kaggle smoke PASS loss 11.795 → 3.743 — অযাচাইকৃত)। লাইসেন্স Hugging Face API-তে Apache-2.0, gated নয় (এজেন্ট যাচাই 2026-12-24)। lr সিদ্ধান্ত Md-এর কাছে বাকি।
 - **Fine-tune 2 lr = 1e-4** (Md অনুমোদিত 2026-12-24): xlsr-53-র মতোই, যাতে দুই মডেলের তুলনা fair হয়। Kaggle-এ training শুরু (Muse-এর খবর)।
+
+## 2026-12-31 — v29 (Md অনুমোদিত)
+- Fine-tune শেষ; Md Colab-এর xlsr-53 বেছে একবারের test চালিয়েছেন (Muse): test CER_codepoint 0.5127, recall 0.3437 — মাইলফলক পাস (অযাচাইকৃত, report_bundle-এর অপেক্ষা)। Test আর চালানো হবে না।
+- v29 package-এর `variant_map.json` পুরোনো v18 — বসানো হয়নি; repo-র v28 (আঁরার/আঁরারে-সহ) বহাল।
+- নতুন `tools/quantize_eval.py`: int8 dynamic quantization (MatMul/Gemm), শুধু dev; test চাইলে বাতিল করে। ছোট নমুনা মডেলে end-to-end যাচাই। `.venv`-এ onnx 1.24.0 + onnxruntime 1.32.0 যোগ (~108 MB)।
+- আসল মাপের জন্য মডেল দরকার: হয় Muse Colab-এ স্ক্রিপ্ট চালিয়ে ছোট ফল ফেরত দেবে (Mac-এ কোনো বড় download নয়), নয়তো Md-এর অনুমোদনে 1262.5 MB ONNX Mac-এ আসবে।

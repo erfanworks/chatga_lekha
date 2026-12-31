@@ -1,0 +1,63 @@
+{
+ "split": "dev",
+ "clips": 34,
+ "onnxruntime": "1.32.0",
+ "size_mb": {
+  "fp32": 1262.5,
+  "int8": 355.1
+ },
+ "argmax_agreement_int8_vs_fp32": 0.9797,
+ "fp32": {
+  "latency_cpu": [
+   {
+    "threads": 1,
+    "ms_per_clip_mean": 19615.4,
+    "ms_per_clip_max": 30359.5,
+    "real_time_factor": 1.1361,
+    "audio_seconds": 587.0
+   },
+   {
+    "threads": 2,
+    "ms_per_clip_mean": 15409.8,
+    "ms_per_clip_max": 22635.3,
+    "real_time_factor": 0.8925,
+    "audio_seconds": 587.0
+   }
+  ],
+  "dev": {
+   "clips": 34,
+   "WER": 0.9935,
+   "CER_grapheme": 0.6877,
+   "CER_codepoint": 0.553,
+   "dialect_recall": 0.3529,
+   "dialect_ref_words": 221
+  }
+ },
+ "int8": {
+  "latency_cpu": [
+   {
+    "threads": 1,
+    "ms_per_clip_mean": 11447.6,
+    "ms_per_clip_max": 18328.4,
+    "real_time_factor": 0.663,
+    "audio_seconds": 587.0
+   },
+   {
+    "threads": 2,
+    "ms_per_clip_mean": 10825.4,
+    "ms_per_clip_max": 18375.4,
+    "real_time_factor": 0.627,
+    "audio_seconds": 587.0
+   }
+  ],
+  "dev": {
+   "clips": 34,
+   "WER": 0.9899,
+   "CER_grapheme": 0.683,
+   "CER_codepoint": 0.5458,
+   "dialect_recall": 0.3484,
+   "dialect_ref_words": 221
+  }
+ },
+ "note": "Latency is on this machine's CPU, not a phone. dev metrics come from tools/measure.py (lexicon_candidates dialect list), so they can differ slightly from train_finetune.py's own numbers; compare fp32 vs int8 within this report."
+}

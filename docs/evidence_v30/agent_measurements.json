@@ -1,0 +1,14 @@
+{
+ "measured_by": "agent, 2026-12-31, tools/measure.py --lexicon data/external/chatgaiyyaalap/lexicon_candidates.json, manifest_dev_r42 (34 clips, 221 dialect ref words)",
+ "lm_leak_check": {"dev_exact_in_corpus_v2": 0, "dev_5gram_overlap": "0/949", "test_exact_in_corpus_v2": 0, "test_5gram_overlap": "0/3952"},
+ "rows": {
+  "fp32":               {"WER": 0.9935, "CER_grapheme": 0.6877, "CER_codepoint": 0.553,  "dialect_recall": 0.3529, "dialect_precision": 0.4875},
+  "int8":               {"WER": 0.9899, "CER_grapheme": 0.683,  "CER_codepoint": 0.5458, "dialect_recall": 0.3484, "dialect_precision": 0.4873},
+  "fp32+correct.py":    {"WER": 1.0147, "CER_grapheme": 0.7213, "CER_codepoint": 0.6035, "dialect_recall": 0.4253, "dialect_precision": 0.3394},
+  "int8+correct.py":    {"WER": 0.9917, "CER_grapheme": 0.7039, "CER_codepoint": 0.5822, "dialect_recall": 0.3937, "dialect_precision": 0.3164},
+  "fp32+keepseg (exploratory)": {"WER": 0.9659, "CER_grapheme": 0.6867, "CER_codepoint": 0.5832, "dialect_recall": 0.3982, "dialect_precision": 0.3411},
+  "int8+keepseg (exploratory)": {"WER": 0.9677, "CER_grapheme": 0.685,  "CER_codepoint": 0.5778, "dialect_recall": 0.3982, "dialect_precision": 0.3478}
+ },
+ "identical_clips_fp32_vs_int8": "0/34",
+ "note": "correct.py default params (word bonus 2.0, OOV penalty -2.5), no tuning. keepseg = correct_words() from correct.py applied to the model's own words, no re-segmentation; exploratory only. dialect_precision = dialect-form hits / dialect-form words in hypothesis (agent's own script). Size, latency and argmax agreement are Muse-reported (model not on this Mac)."
+}

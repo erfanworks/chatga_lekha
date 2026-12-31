@@ -1,0 +1,187 @@
+{
+ "model": "facebook/wav2vec2-large-xlsr-53",
+ "config": {
+  "model": "facebook/wav2vec2-large-xlsr-53",
+  "tiny": false,
+  "epochs": 0,
+  "batch": 4,
+  "accum": 1,
+  "lr": 0.0001,
+  "warmup_ratio": 0.1,
+  "freeze_epochs": null,
+  "resume": false,
+  "limit_train": null,
+  "max_dev": null,
+  "eval_test": true,
+  "eval_only": true,
+  "export_onnx": true,
+  "seed": 42,
+  "out": "/content/drive/MyDrive/chatga_lekha_ft/runs/xlsr53"
+ },
+ "device": "cpu",
+ "train_clips": 1406,
+ "dev_clips": 34,
+ "best_epoch": 8,
+ "best_dev_CER_codepoint": 0.5614,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 7.3727,
+   "dev": {
+    "clips": 34,
+    "WER": 1.0,
+    "CER_grapheme": 1.0,
+    "CER_codepoint": 1.0,
+    "dialect_recall": 0.0,
+    "dialect_ref_words": 221
+   },
+   "minutes": 17.8
+  },
+  {
+   "epoch": 2,
+   "train_loss": 3.315,
+   "dev": {
+    "clips": 34,
+    "WER": 1.0,
+    "CER_grapheme": 1.0,
+    "CER_codepoint": 1.0,
+    "dialect_recall": 0.0,
+    "dialect_ref_words": 221
+   },
+   "minutes": 35.9
+  },
+  {
+   "epoch": 3,
+   "train_loss": 3.2558,
+   "dev": {
+    "clips": 34,
+    "WER": 1.0,
+    "CER_grapheme": 1.0,
+    "CER_codepoint": 1.0,
+    "dialect_recall": 0.0,
+    "dialect_ref_words": 221
+   },
+   "minutes": 53.8
+  },
+  {
+   "epoch": 4,
+   "train_loss": 3.2159,
+   "dev": {
+    "clips": 34,
+    "WER": 1.0,
+    "CER_grapheme": 1.0,
+    "CER_codepoint": 1.0,
+    "dialect_recall": 0.0,
+    "dialect_ref_words": 221
+   },
+   "minutes": 71.7
+  },
+  {
+   "epoch": 5,
+   "train_loss": 2.4868,
+   "dev": {
+    "clips": 34,
+    "WER": 1.059,
+    "CER_grapheme": 0.7486,
+    "CER_codepoint": 0.5901,
+    "dialect_recall": 0.1312,
+    "dialect_ref_words": 221
+   },
+   "minutes": 89.8
+  },
+  {
+   "epoch": 6,
+   "train_loss": 1.9084,
+   "dev": {
+    "clips": 34,
+    "WER": 1.023,
+    "CER_grapheme": 0.7224,
+    "CER_codepoint": 0.5688,
+    "dialect_recall": 0.2353,
+    "dialect_ref_words": 221
+   },
+   "minutes": 107.7
+  },
+  {
+   "epoch": 7,
+   "train_loss": 1.6736,
+   "dev": {
+    "clips": 34,
+    "WER": 1.07,
+    "CER_grapheme": 0.715,
+    "CER_codepoint": 0.5694,
+    "dialect_recall": 0.3484,
+    "dialect_ref_words": 221
+   },
+   "minutes": 126.4
+  },
+  {
+   "epoch": 8,
+   "train_loss": 1.5202,
+   "dev": {
+    "clips": 34,
+    "WER": 1.0323,
+    "CER_grapheme": 0.717,
+    "CER_codepoint": 0.5614,
+    "dialect_recall": 0.3303,
+    "dialect_ref_words": 221
+   },
+   "minutes": 19.0
+  },
+  {
+   "epoch": 9,
+   "train_loss": 1.4349,
+   "dev": {
+    "clips": 34,
+    "WER": 1.0138,
+    "CER_grapheme": 0.6978,
+    "CER_codepoint": 0.5614,
+    "dialect_recall": 0.3529,
+    "dialect_ref_words": 221
+   },
+   "minutes": 38.3
+  },
+  {
+   "epoch": 10,
+   "train_loss": 1.3746,
+   "dev": {
+    "clips": 34,
+    "WER": 1.0055,
+    "CER_grapheme": 0.6931,
+    "CER_codepoint": 0.563,
+    "dialect_recall": 0.362,
+    "dialect_ref_words": 221
+   },
+   "minutes": 17.9
+  }
+ ],
+ "caveat": "Ben-10 has no speaker metadata; train/test speaker overlap cannot be ruled out, test scores may be optimistic.",
+ "best_dev": {
+  "clips": 34,
+  "WER": 0.9935,
+  "CER_grapheme": 0.6877,
+  "CER_codepoint": 0.553,
+  "dialect_recall": 0.3529,
+  "dialect_ref_words": 221
+ },
+ "test": {
+  "clips": 140,
+  "WER": 0.9277,
+  "CER_grapheme": 0.6354,
+  "CER_codepoint": 0.5127,
+  "dialect_recall": 0.3437,
+  "dialect_ref_words": 902
+ },
+ "milestone": {
+  "CER_codepoint<=0.55": true,
+  "dialect_recall>=0.15": true
+ },
+ "onnx": {
+  "path": "/content/drive/MyDrive/chatga_lekha_ft/runs/xlsr53/best/model.onnx",
+  "size_mb": 1262.5,
+  "logits_max_abs_diff": 0.00010161101818084717,
+  "argmax_agreement": 1.0,
+  "decode_match_torch": true,
+  "decode_sample": "েকিলগি বের এক বারাই রেইর তুন আ ডুককিলাম তো ডুককিলিয়ে উইডি এনডে বে জিমেল ফালেরে আঁরর ইদি ক্যানে এড অই গেইবু বে জিমের ইদি যেত্তে পাটয়া চেন্স গইদি আঁর ইদি পাসিয ডে চিনসগ বেকিল গাড়া আইয়্ে ডুকিয়ারেখন "
+ }
+}

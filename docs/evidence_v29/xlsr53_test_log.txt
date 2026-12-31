@@ -1,0 +1,12 @@
+[train] device cpu | torch 2.14.1+cpu
+[train] vocab size 60
+[train] train clips present 1406 (missing 0) | dev 34 (missing 0)
+[train] usable train 1406 | dev 34 | skipped chars 0
+[train] best checkpoint dev: {'clips': 34, 'WER': 0.9935, 'CER_grapheme': 0.6877, 'CER_codepoint': 0.553, 'dialect_recall': 0.3529, 'dialect_ref_words': 221}
+[train] test: {'clips': 140, 'WER': 0.9277, 'CER_grapheme': 0.6354, 'CER_codepoint': 0.5127, 'dialect_recall': 0.3437, 'dialect_ref_words': 902} | milestone: {'CER_codepoint<=0.55': True, 'dialect_recall>=0.15': True}
+/content/chatga/tools/train_finetune.py:397: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(
+/usr/local/lib/python3.13/dist-packages/transformers/integrations/sdpa_attention.py:148: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  is_causal = q_length > 1 and attention_mask is None and is_causal
+[train] onnx exported 1262.5 MB | argmax agreement 1.0000 | decode matches torch: True
+[train] done - report: /content/drive/MyDrive/chatga_lekha_ft/runs/xlsr53/train_report.json

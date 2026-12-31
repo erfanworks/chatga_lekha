@@ -93,3 +93,4 @@ Muse-এর নোট (AGENT_NOTE_V25)-এর বাড়তি দুটো �
 - v29 package-এর `variant_map.json` পুরোনো v18 — বসানো হয়নি; repo-র v28 (আঁরার/আঁরারে-সহ) বহাল।
 - নতুন `tools/quantize_eval.py`: int8 dynamic quantization (MatMul/Gemm), শুধু dev; test চাইলে বাতিল করে। ছোট নমুনা মডেলে end-to-end যাচাই। `.venv`-এ onnx 1.24.0 + onnxruntime 1.32.0 যোগ (~108 MB)।
 - আসল মাপের জন্য মডেল দরকার: হয় Muse Colab-এ স্ক্রিপ্ট চালিয়ে ছোট ফল ফেরত দেবে (Mac-এ কোনো বড় download নয়), নয়তো Md-এর অনুমোদনে 1262.5 MB ONNX Mac-এ আসবে।
+- report_bundle যাচাই (2026-12-31): xlsr-53-এর test (0.5127 / 0.3437, একবার) আর tested checkpoint (epoch 11, dev 0.553) যাচাইকৃত; মাইলফলক পাস। history.json মাত্র epoch 1–10, লগে epoch 10–15 তিনবার (Drive-এর পুরোনো last/), "best" তুলনা পুরোনো history-তে হয়েছে — ইতিহাস এলোমেলো, test ফল বৈধ। Kaggle ফাইল আসেনি → arijitx অযাচাইকৃত। প্রমাণ: docs/evidence_v29/।

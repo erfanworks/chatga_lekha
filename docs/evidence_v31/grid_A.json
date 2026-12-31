@@ -1,0 +1,121 @@
+{
+ "base_A": {
+  "WER": 0.9761,
+  "CER_grapheme": 0.6608,
+  "CER_codepoint": 0.5244,
+  "dialect_recall": 0.4796,
+  "precision": 0.5222
+ },
+ "v4_a0.3_b0.0_A": {
+  "WER": 0.9174,
+  "CER_grapheme": 0.6676,
+  "CER_codepoint": 0.5292,
+  "dialect_recall": 0.1939,
+  "precision": 0.6786
+ },
+ "v4_a0.3_b1.0_A": {
+  "WER": 0.8514,
+  "CER_grapheme": 0.6554,
+  "CER_codepoint": 0.5248,
+  "dialect_recall": 0.398,
+  "precision": 0.5342
+ },
+ "v4_a0.3_b2.0_A": {
+  "WER": 0.8862,
+  "CER_grapheme": 0.652,
+  "CER_codepoint": 0.5152,
+  "dialect_recall": 0.4694,
+  "precision": 0.4144
+ },
+ "v4_a0.3_b3.0_A": {
+  "WER": 0.9853,
+  "CER_grapheme": 0.6561,
+  "CER_codepoint": 0.52,
+  "dialect_recall": 0.5612,
+  "precision": 0.3642
+ },
+ "v4_a0.5_b0.0_A": {
+  "WER": 0.989,
+  "CER_grapheme": 0.6682,
+  "CER_codepoint": 0.5308,
+  "dialect_recall": 0.0408,
+  "precision": 1.0
+ },
+ "v4_a0.5_b1.0_A": {
+  "WER": 0.9633,
+  "CER_grapheme": 0.6669,
+  "CER_codepoint": 0.5304,
+  "dialect_recall": 0.0816,
+  "precision": 0.6667
+ },
+ "v4_a0.5_b2.0_A": {
+  "WER": 0.8936,
+  "CER_grapheme": 0.6615,
+  "CER_codepoint": 0.5244,
+  "dialect_recall": 0.2347,
+  "precision": 0.575
+ },
+ "v4_a0.5_b3.0_A": {
+  "WER": 0.8459,
+  "CER_grapheme": 0.6452,
+  "CER_codepoint": 0.5172,
+  "dialect_recall": 0.3776,
+  "precision": 0.4253
+ },
+ "v4_a0.8_b0.0_A": {
+  "WER": 0.9982,
+  "CER_grapheme": 0.6703,
+  "CER_codepoint": 0.5328,
+  "dialect_recall": 0.0102,
+  "precision": 1.0
+ },
+ "v4_a0.8_b1.0_A": {
+  "WER": 0.9945,
+  "CER_grapheme": 0.6682,
+  "CER_codepoint": 0.5316,
+  "dialect_recall": 0.0204,
+  "precision": 1.0
+ },
+ "v4_a0.8_b2.0_A": {
+  "WER": 0.9927,
+  "CER_grapheme": 0.6676,
+  "CER_codepoint": 0.5308,
+  "dialect_recall": 0.0204,
+  "precision": 1.0
+ },
+ "v4_a0.8_b3.0_A": {
+  "WER": 0.9872,
+  "CER_grapheme": 0.6662,
+  "CER_codepoint": 0.5288,
+  "dialect_recall": 0.051,
+  "precision": 0.625
+ },
+ "v4_a1.2_b0.0_A": {
+  "WER": 1.0,
+  "CER_grapheme": 0.6703,
+  "CER_codepoint": 0.5328,
+  "dialect_recall": 0.0,
+  "precision": 0.0
+ },
+ "v4_a1.2_b1.0_A": {
+  "WER": 0.9982,
+  "CER_grapheme": 0.6703,
+  "CER_codepoint": 0.5328,
+  "dialect_recall": 0.0102,
+  "precision": 1.0
+ },
+ "v4_a1.2_b2.0_A": {
+  "WER": 0.9963,
+  "CER_grapheme": 0.6696,
+  "CER_codepoint": 0.5324,
+  "dialect_recall": 0.0204,
+  "precision": 1.0
+ },
+ "v4_a1.2_b3.0_A": {
+  "WER": 0.9945,
+  "CER_grapheme": 0.6682,
+  "CER_codepoint": 0.5316,
+  "dialect_recall": 0.0204,
+  "precision": 1.0
+ }
+}

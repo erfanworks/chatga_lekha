@@ -1,0 +1,255 @@
+{
+  "model_path": "/content/drive/MyDrive/chatga_lekha_ft/runs/quant_xlsr53/model.int8.onnx",
+  "model_bytes": 355141121,
+  "manifest": "data/external/ben10_chittagong/manifest_dev_r42.json",
+  "split": "dev",
+  "clips": 34,
+  "sample_rate": 16000,
+  "frame_stride_ms": 20,
+  "frame_stride_samples": 320,
+  "frame_stride_note": "wav2vec2 conv stride 320 samples at 16000 Hz = 20 ms; T verified against audio duration per clip in script output (samples/T approx 320)",
+  "vocab_size": 60,
+  "vocab_order": [
+    "<blank>",
+    " ",
+    "ঁ",
+    "ং",
+    "ঃ",
+    "অ",
+    "আ",
+    "ই",
+    "ঈ",
+    "উ",
+    "ঊ",
+    "এ",
+    "ঐ",
+    "ও",
+    "ক",
+    "খ",
+    "গ",
+    "ঘ",
+    "ঙ",
+    "চ",
+    "ছ",
+    "জ",
+    "ঝ",
+    "ঞ",
+    "ট",
+    "ঠ",
+    "ড",
+    "ঢ",
+    "ণ",
+    "ত",
+    "থ",
+    "দ",
+    "ধ",
+    "ন",
+    "প",
+    "ফ",
+    "ব",
+    "ভ",
+    "ম",
+    "য",
+    "র",
+    "ল",
+    "শ",
+    "ষ",
+    "স",
+    "হ",
+    "়",
+    "া",
+    "ি",
+    "ী",
+    "ু",
+    "ূ",
+    "ৃ",
+    "ে",
+    "ৈ",
+    "ো",
+    "ৌ",
+    "্",
+    "ৎ",
+    "‍"
+  ],
+  "vocab_ordering": "index 0 = <blank> (CTC blank); indices 1..59 = chars from data/external/ben10_chittagong/ctc_char_vocab.json in exact file order, via load_vocab in tools/quantize_eval.py (same id layout as train_finetune.load_vocab)",
+  "keys": "manifest file field verbatim, e.g. audio/valid_chittagong_(1).wav",
+  "array": "log_softmax over vocab axis, float32, shape [T, V]",
+  "preprocessing": "soundfile float32, mono mean if needed, normalize_wave from tools/quantize_eval.py: (x-mean)/sqrt(var+1e-7) per clip",
+  "provider": "CPUExecutionProvider",
+  "T_min": 562,
+  "T_max": 1236,
+  "shapes": {
+    "audio/valid_chittagong_(1).wav": [
+      951,
+      60
+    ],
+    "audio/valid_chittagong_(3).wav": [
+      838,
+      60
+    ],
+    "audio/valid_chittagong_(14).wav": [
+      775,
+      60
+    ],
+    "audio/valid_chittagong_(20).wav": [
+      774,
+      60
+    ],
+    "audio/valid_chittagong_(31).wav": [
+      858,
+      60
+    ],
+    "audio/valid_chittagong_(38).wav": [
+      770,
+      60
+    ],
+    "audio/valid_chittagong_(44).wav": [
+      791,
+      60
+    ],
+    "audio/valid_chittagong_(46).wav": [
+      830,
+      60
+    ],
+    "audio/valid_chittagong_(51).wav": [
+      935,
+      60
+    ],
+    "audio/valid_chittagong_(54).wav": [
+      649,
+      60
+    ],
+    "audio/valid_chittagong_(55).wav": [
+      777,
+      60
+    ],
+    "audio/valid_chittagong_(56).wav": [
+      913,
+      60
+    ],
+    "audio/valid_chittagong_(62).wav": [
+      825,
+      60
+    ],
+    "audio/valid_chittagong_(67).wav": [
+      562,
+      60
+    ],
+    "audio/valid_chittagong_(76).wav": [
+      999,
+      60
+    ],
+    "audio/valid_chittagong_(97).wav": [
+      903,
+      60
+    ],
+    "audio/valid_chittagong_(101).wav": [
+      817,
+      60
+    ],
+    "audio/valid_chittagong_(104).wav": [
+      802,
+      60
+    ],
+    "audio/valid_chittagong_(113).wav": [
+      962,
+      60
+    ],
+    "audio/valid_chittagong_(123).wav": [
+      929,
+      60
+    ],
+    "audio/valid_chittagong_(124).wav": [
+      758,
+      60
+    ],
+    "audio/valid_chittagong_(125).wav": [
+      826,
+      60
+    ],
+    "audio/valid_chittagong_(134).wav": [
+      794,
+      60
+    ],
+    "audio/valid_chittagong_(135).wav": [
+      1047,
+      60
+    ],
+    "audio/valid_chittagong_(136).wav": [
+      982,
+      60
+    ],
+    "audio/valid_chittagong_(139).wav": [
+      1236,
+      60
+    ],
+    "audio/valid_chittagong_(144).wav": [
+      802,
+      60
+    ],
+    "audio/valid_chittagong_(149).wav": [
+      1057,
+      60
+    ],
+    "audio/valid_chittagong_(153).wav": [
+      1183,
+      60
+    ],
+    "audio/valid_chittagong_(158).wav": [
+      830,
+      60
+    ],
+    "audio/valid_chittagong_(167).wav": [
+      805,
+      60
+    ],
+    "audio/valid_chittagong_(171).wav": [
+      780,
+      60
+    ],
+    "audio/valid_chittagong_(172).wav": [
+      802,
+      60
+    ],
+    "audio/valid_chittagong_(176).wav": [
+      762,
+      60
+    ]
+  },
+  "durations_s": {
+    "audio/valid_chittagong_(1).wav": 19.036,
+    "audio/valid_chittagong_(3).wav": 16.768,
+    "audio/valid_chittagong_(14).wav": 15.524,
+    "audio/valid_chittagong_(20).wav": 15.488,
+    "audio/valid_chittagong_(31).wav": 17.184,
+    "audio/valid_chittagong_(38).wav": 15.424,
+    "audio/valid_chittagong_(44).wav": 15.836,
+    "audio/valid_chittagong_(46).wav": 16.608,
+    "audio/valid_chittagong_(51).wav": 18.72,
+    "audio/valid_chittagong_(54).wav": 12.991,
+    "audio/valid_chittagong_(55).wav": 15.548,
+    "audio/valid_chittagong_(56).wav": 18.272,
+    "audio/valid_chittagong_(62).wav": 16.512,
+    "audio/valid_chittagong_(67).wav": 11.264,
+    "audio/valid_chittagong_(76).wav": 19.996,
+    "audio/valid_chittagong_(97).wav": 18.08,
+    "audio/valid_chittagong_(101).wav": 16.352,
+    "audio/valid_chittagong_(104).wav": 16.064,
+    "audio/valid_chittagong_(113).wav": 19.264,
+    "audio/valid_chittagong_(123).wav": 18.588,
+    "audio/valid_chittagong_(124).wav": 15.168,
+    "audio/valid_chittagong_(125).wav": 16.544,
+    "audio/valid_chittagong_(134).wav": 15.904,
+    "audio/valid_chittagong_(135).wav": 20.956,
+    "audio/valid_chittagong_(136).wav": 19.648,
+    "audio/valid_chittagong_(139).wav": 24.736,
+    "audio/valid_chittagong_(144).wav": 16.064,
+    "audio/valid_chittagong_(149).wav": 21.152,
+    "audio/valid_chittagong_(153).wav": 23.68,
+    "audio/valid_chittagong_(158).wav": 16.608,
+    "audio/valid_chittagong_(167).wav": 16.124,
+    "audio/valid_chittagong_(171).wav": 15.616,
+    "audio/valid_chittagong_(172).wav": 16.064,
+    "audio/valid_chittagong_(176).wav": 15.26
+  }
+}

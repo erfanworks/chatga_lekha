@@ -1,0 +1,38 @@
+{
+ "B": {
+  "WER": 0.8537,
+  "CER_grapheme": 0.5834,
+  "CER_codepoint": 0.5134,
+  "dialect_recall": 0.4878,
+  "precision": 0.3922,
+  "hyp_words": 548,
+  "ref_words": 540
+ },
+ "all": {
+  "WER": 0.8442,
+  "CER_grapheme": 0.5849,
+  "CER_codepoint": 0.5001,
+  "dialect_recall": 0.5294,
+  "precision": 0.4021,
+  "hyp_words": 1083,
+  "ref_words": 1085
+ },
+ "nolm_B": {
+  "WER": 1.0259,
+  "CER_grapheme": 0.6849,
+  "CER_codepoint": 0.5604,
+  "dialect_recall": 0.3577,
+  "precision": 0.44,
+  "hyp_words": 618,
+  "ref_words": 540
+ },
+ "nolm_all": {
+  "WER": 1.0009,
+  "CER_grapheme": 0.6729,
+  "CER_codepoint": 0.5424,
+  "dialect_recall": 0.4118,
+  "precision": 0.4789,
+  "hyp_words": 1215,
+  "ref_words": 1085
+ }
+}

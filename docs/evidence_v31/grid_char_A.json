@@ -1,0 +1,137 @@
+{
+ "a0.1_b0.0": {
+  "WER": 0.9083,
+  "CER_grapheme": 0.6188,
+  "CER_codepoint": 0.5112,
+  "dialect_recall": 0.5102,
+  "precision": 0.4673,
+  "hyp_words": 573,
+  "ref_words": 545
+ },
+ "a0.1_b0.5": {
+  "WER": 0.9596,
+  "CER_grapheme": 0.6378,
+  "CER_codepoint": 0.5228,
+  "dialect_recall": 0.5204,
+  "precision": 0.408,
+  "hyp_words": 637,
+  "ref_words": 545
+ },
+ "a0.1_b1.0": {
+  "WER": 1.0257,
+  "CER_grapheme": 0.6669,
+  "CER_codepoint": 0.5532,
+  "dialect_recall": 0.5306,
+  "precision": 0.3741,
+  "hyp_words": 691,
+  "ref_words": 545
+ },
+ "a0.2_b0.0": {
+  "WER": 0.8624,
+  "CER_grapheme": 0.5897,
+  "CER_codepoint": 0.4928,
+  "dialect_recall": 0.5408,
+  "precision": 0.4454,
+  "hyp_words": 548,
+  "ref_words": 545
+ },
+ "a0.2_b0.5": {
+  "WER": 0.9321,
+  "CER_grapheme": 0.6222,
+  "CER_codepoint": 0.5128,
+  "dialect_recall": 0.5204,
+  "precision": 0.3835,
+  "hyp_words": 616,
+  "ref_words": 545
+ },
+ "a0.2_b1.0": {
+  "WER": 0.9688,
+  "CER_grapheme": 0.6418,
+  "CER_codepoint": 0.5324,
+  "dialect_recall": 0.551,
+  "precision": 0.3803,
+  "hyp_words": 670,
+  "ref_words": 545
+ },
+ "a0.3_b0.0": {
+  "WER": 0.844,
+  "CER_grapheme": 0.585,
+  "CER_codepoint": 0.4912,
+  "dialect_recall": 0.5408,
+  "precision": 0.4417,
+  "hyp_words": 525,
+  "ref_words": 545
+ },
+ "a0.3_b0.5": {
+  "WER": 0.8862,
+  "CER_grapheme": 0.5951,
+  "CER_codepoint": 0.4964,
+  "dialect_recall": 0.5918,
+  "precision": 0.4265,
+  "hyp_words": 585,
+  "ref_words": 545
+ },
+ "a0.3_b1.0": {
+  "WER": 0.9431,
+  "CER_grapheme": 0.6215,
+  "CER_codepoint": 0.5164,
+  "dialect_recall": 0.602,
+  "precision": 0.3907,
+  "hyp_words": 657,
+  "ref_words": 545
+ },
+ "a0.5_b0.0": {
+  "WER": 0.8165,
+  "CER_grapheme": 0.5992,
+  "CER_codepoint": 0.5104,
+  "dialect_recall": 0.4898,
+  "precision": 0.381,
+  "hyp_words": 461,
+  "ref_words": 545
+ },
+ "a0.5_b0.5": {
+  "WER": 0.8349,
+  "CER_grapheme": 0.5863,
+  "CER_codepoint": 0.4868,
+  "dialect_recall": 0.5816,
+  "precision": 0.413,
+  "hyp_words": 535,
+  "ref_words": 545
+ },
+ "a0.5_b1.0": {
+  "WER": 0.8881,
+  "CER_grapheme": 0.6066,
+  "CER_codepoint": 0.4988,
+  "dialect_recall": 0.6224,
+  "precision": 0.3961,
+  "hyp_words": 604,
+  "ref_words": 545
+ },
+ "a0.8_b0.0": {
+  "WER": 0.7982,
+  "CER_grapheme": 0.6256,
+  "CER_codepoint": 0.5556,
+  "dialect_recall": 0.4796,
+  "precision": 0.4017,
+  "hyp_words": 381,
+  "ref_words": 545
+ },
+ "a0.8_b0.5": {
+  "WER": 0.8128,
+  "CER_grapheme": 0.5985,
+  "CER_codepoint": 0.5168,
+  "dialect_recall": 0.5714,
+  "precision": 0.4058,
+  "hyp_words": 465,
+  "ref_words": 545
+ },
+ "a0.8_b1.0": {
+  "WER": 0.8422,
+  "CER_grapheme": 0.5972,
+  "CER_codepoint": 0.498,
+  "dialect_recall": 0.5918,
+  "precision": 0.3867,
+  "hyp_words": 532,
+  "ref_words": 545
+ }
+}

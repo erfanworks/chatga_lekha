@@ -94,3 +94,12 @@ Muse-এর নোট (AGENT_NOTE_V25)-এর বাড়তি দুটো �
 - নতুন `tools/quantize_eval.py`: int8 dynamic quantization (MatMul/Gemm), শুধু dev; test চাইলে বাতিল করে। ছোট নমুনা মডেলে end-to-end যাচাই। `.venv`-এ onnx 1.24.0 + onnxruntime 1.32.0 যোগ (~108 MB)।
 - আসল মাপের জন্য মডেল দরকার: হয় Muse Colab-এ স্ক্রিপ্ট চালিয়ে ছোট ফল ফেরত দেবে (Mac-এ কোনো বড় download নয়), নয়তো Md-এর অনুমোদনে 1262.5 MB ONNX Mac-এ আসবে।
 - report_bundle যাচাই (2026-12-31): xlsr-53-এর test (0.5127 / 0.3437, একবার) আর tested checkpoint (epoch 11, dev 0.553) যাচাইকৃত; মাইলফলক পাস। history.json মাত্র epoch 1–10, লগে epoch 10–15 তিনবার (Drive-এর পুরোনো last/), "best" তুলনা পুরোনো history-তে হয়েছে — ইতিহাস এলোমেলো, test ফল বৈধ। Kaggle ফাইল আসেনি → arijitx অযাচাইকৃত। প্রমাণ: docs/evidence_v29/।
+
+## 2026-12-31 — int8, decode আর char LM (Md অনুমোদিত)
+- int8-এর সংখ্যা চূড়ান্ত হিসেবে নেওয়া হলো quant_report থেকে: dev CER_codepoint 0.5458, recall 0.3484, আকার 355.1 MB। আগের "0.5443 / 0.3529" বাদ। Kaggle (arijitx)-এর সংখ্যা অযাচাইকৃতই থাকবে।
+- `correct.py` (শুধু লেখা দেখে সংশোধন) পণ্যে যাবে না, কারণ dev-এ CER খারাপ করে। word-LM shallow fusion-ও এখনকার রূপে ব্যর্থ: decoder শব্দের মাঝে ফাঁক দেওয়া বন্ধ করে দেয়।
+- **Phase 3-এর decode-এর প্রধান প্রার্থী: CTC prefix beam search আর অক্ষর-স্তরের LM** (char 6-gram KN, v28 corpus, α 0.5, β 0.5)। Md অনুমোদন দিয়েছেন 2026-12-31।
+  - ভাগ B-তে, যেখানে টিউনিং হয়নি: CER 0.5604 থেকে 0.5134, WER 1.03 থেকে 0.85, recall 0.36 থেকে 0.49।
+  - precision 0.44 থেকে 0.39-এ নেমেছে। আগে ঠিক করা সীমা (0.02) এতে পার হয়ে গেছে, তবু Md এই বিনিময় গ্রহণ করেছেন।
+  - চূড়ান্ত যাচাই হবে Md-এর ২০ বাক্যে। প্রমাণ: phase0-report §৬–§৮, docs/evidence_v30/ আর docs/evidence_v31/।
+- এখনো খোলা: প্রত্যয়যুক্ত রূপগুলো (অ্যাঁইও, অ্যাঁরাও ইত্যাদি) আঁই-, আঁরা- রূপে যাবে কিনা। এটা Md-এর সিদ্ধান্ত।

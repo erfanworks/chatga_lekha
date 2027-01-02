@@ -1,0 +1,32 @@
+{
+ "16": {
+  "WER": 0.8562,
+  "CER_grapheme": 0.5933,
+  "CER_codepoint": 0.5073,
+  "dialect_recall": 0.5249,
+  "precision": 0.407,
+  "hyp_words": 1063,
+  "ref_words": 1085,
+  "seconds": 19.9
+ },
+ "32": {
+  "WER": 0.8442,
+  "CER_grapheme": 0.5849,
+  "CER_codepoint": 0.5001,
+  "dialect_recall": 0.5294,
+  "precision": 0.4021,
+  "hyp_words": 1083,
+  "ref_words": 1085,
+  "seconds": 44.5
+ },
+ "64": {
+  "WER": 0.8461,
+  "CER_grapheme": 0.5845,
+  "CER_codepoint": 0.5019,
+  "dialect_recall": 0.5385,
+  "precision": 0.4034,
+  "hyp_words": 1090,
+  "ref_words": 1085,
+  "seconds": 107.1
+ }
+}

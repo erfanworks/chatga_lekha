@@ -1,5 +1,5 @@
 {
- "status": "locked_md_approved_2027-01-02_v29 (v28 map + অ্যাঁইও→আঁইও, অ্যাঁরাও→আঁরাও; evidence Ben-10 train আঁইও 24 / আঁরাও 6, অ্যাঁইও/অ্যাঁরাও 0; Alap chat অ্যাঁইও 8 / অ্যাঁরাও 4)",
+ "status": "locked_md_approved_2027-01-02_v30 (v29 map + same rule for all অ্যাঁ- suffixed forms: অ্যাঁইই→আঁইই, অ্যাঁরতুন→আঁরতুন, অ্যাঁরাই→আঁরাই, অ্যাঁরও→আঁরও, অ্যাঁরর→আঁরর, অ্যাঁরই→আঁরই, অ্যাঁরেও→আঁরেও; evidence Ben-10 train আঁরও 6 / আঁরেও 2 / আঁরতুন 1, অ্যাঁ- forms 0; আঁইই/আঁরাই/আঁরর/আঁরই occur nowhere: rule-based by Md, not data; Alap chat variants 1-2 each)",
  "decision_basis": "Md delegated the decision after describing his usage (তোই = close friends/younger; তুই 'tooui' = respectful peer/unfamiliar). Muse analysed ChatgaiyyaAlap parallels, Ben-10 speech, and phrasebook sources (Wikitravel/Wikivoyage Chittagonian phrasebooks).",
  "levels": {
   "আপনি_level": {
@@ -35,7 +35,14 @@
   "অ্যাঁরার": "আঁরার",
   "অ্যাঁরারে": "আঁরারে",
   "অ্যাঁইও": "আঁইও",
-  "অ্যাঁরাও": "আঁরাও"
+  "অ্যাঁরাও": "আঁরাও",
+  "অ্যাঁইই": "আঁইই",
+  "অ্যাঁরতুন": "আঁরতুন",
+  "অ্যাঁরাই": "আঁরাই",
+  "অ্যাঁরও": "আঁরও",
+  "অ্যাঁরর": "আঁরর",
+  "অ্যাঁরই": "আঁরই",
+  "অ্যাঁরেও": "আঁরেও"
  },
  "no_cross_level_mapping": "তুই and তুঁই are different respect levels, never map one to the other.",
  "variants_kept_in_lexicon": [
@@ -55,7 +62,14 @@
   "অ্যাঁরার",
   "অ্যাঁরারে",
   "অ্যাঁইও",
-  "অ্যাঁরাও"
+  "অ্যাঁরাও",
+  "অ্যাঁইই",
+  "অ্যাঁরতুন",
+  "অ্যাঁরাই",
+  "অ্যাঁরও",
+  "অ্যাঁরর",
+  "অ্যাঁরই",
+  "অ্যাঁরেও"
  ],
  "evidence": "Alap parallels: তুঁই->std তুই 177/196, তুই->std তুমি 34/35, তোঁয়ার->তোমার 154, তুঁর->তোর 151, std আপনি->অনে 40. Ben-10 speech: তুই 307, তুঁই 94, অনে 35. Phrasebooks: তুঁই কেন আছো (friend), অনে কেন আছন (formal). Md usage: তোই intimate, তুই respectful peer.",
  "apply_at": "output/lexicon layer only; never to ASR training transcripts",
